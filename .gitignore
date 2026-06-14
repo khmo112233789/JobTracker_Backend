@@ -426,4 +426,8 @@ FodyWeavers.xsd
 *.msi
 *.msix
 *.msm
+<<<<<<< HEAD
 *.msp
+=======
+*.msp
+>>>>>>> ea0d191673a7631fa2a6a315fb56d0305767e6bf
