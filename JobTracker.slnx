@@ -1,7 +1,4 @@
 <Solution>
-  <Folder Name="/Solution Items/">
-    <File Path="docker-compose.yml" />
-  </Folder>
   <Folder Name="/src/">
     <Project Path="src/JobTracker.API/JobTracker.API.csproj" />
     <Project Path="src/JobTracker.Application/JobTracker.Application.csproj" />
